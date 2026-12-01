@@ -1,0 +1,28 @@
+# Local secrets and runtime data
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+**/data/
+**/logs/
+**/.git/
+**/.idea/
+**/.vscode/
+**/.venv/
+**/__pycache__/
+**/.pytest_cache/
+**/node_modules/
+**/dist/
+**/target/
+**/.mvn/apache-maven-*/
+*.zip
+# Documentation and resumes
+*.md
+!**/SKILL.md
+*.pdf
+*.docx
+*.doc
+*.pptx
+**/wiki/
+**/docs/
